@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+
+<html lang="en" xmlns="http://www.w3.org/1999/xhtml">
+<head>
+    <meta charset="utf-8" />
+    <title>Cairo Coffee House</title>
+</head>
+<body>
+    <h1>Cairo Coffee House</h1>
+    <p>Fresh coffee, <em>every single day</em> <br>
+    <a href="https://example1.com"
+target="_blank">About</a>
+|
+<a href="https://example2.com"
+target="_blank">Menu</a>
+|
+<a href="https://example3.com"
+target="_blank">Order</a>
+|
+<a href="https://example4.com"
+target="_blank">Learn HTML</a>
+<br>______________________________________________________________________________________
+    </p>
+
+    <h1>About Us</h1>
+    <p>
+        We are a small coffee shop in <strong>Zagazig</strong>. We roast our beans every morning.
+    </p>
+
+<img src="images/coffee1.png"
+alt="Coffee photo" width="160" height="100">
+
+    <h1>Our Menu</h1>
+<h2>Drinks</h2>
+<ul>
+   <li>Espresso</li>
+    <li>Cappuccino</li>
+   <li>Turkish Coffee</li>
+</ul>
+<h2>How to order</h2>
+<ol>
+    <li>Choose your drink</li>
+    <li>Fill the form below</li>
+    <li>Press Send</li>
+</ol>
+
+<h2>Prices</h2>
+<table border="1" cellpadding="6">
+    <tr>
+    <th>Drinks</th>
+    <th>Size</th>
+    <th>Price(EGP)</th>
+    </tr>
+
+    <tr>
+        <td>Espresso</td>
+        <td>Small</td>
+        <td>40</td>
+    </tr>
+
+    <tr>
+        <td>Cappuccino</td>
+        <td>Medium</td>
+        <td>65</td>
+    </tr>
+
+    <tr>
+        <td>Turkish Coffee</td>
+        <td>Small</td>
+        <td>35</td>
+    </tr>
+</table>
+
+<h1>Customar Review</h1>
+<p>"Best Cappuccino in town!" - <strong>Sara</strong></p>
+
+<h1>Place Your Order</h1>
+
+<form>
+<label for="name">Name:</label>
+<input type="text" id="name" name="name">
+<br><br>
+
+<label for="email">Email:</label>
+<input type="email" id="email" name="email">
+<br><br>
+
+<label for="quantity">Quantity:</label>
+<input type="number" id="quantity" name="quantity">
+<br><br>
+
+<label for="date">Pickup date:</label>
+<input type="date" id="date" name="date">
+<br><br>
+
+<label for="drink">Drink:</label>
+<select id="drink" name="drink">
+<option>Espresso</option>
+<option>Cappuccino</option>
+<option>Turkish Coffee</option>
+</select>
+<br><br>
+<label>
+    <input type="radio" name="suger" value="sweet"> Sweet
+</label>
+<label>
+    <input type="radio" name="suger" value="plain"> Plain
+</label>
+<br><br>
+
+<label for="notes">Notes:</label>
+<br>
+<textarea id="notes" name="notes" rows="3" cols="30"></textarea>
+<br><br>
+<button type="submit">Send Order</button>
+</form>
+
+</body>
+</html>
